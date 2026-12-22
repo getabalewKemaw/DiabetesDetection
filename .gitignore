@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+data/raw/*
+models/notebook_artifacts/
+models/preprocessing/
+models/**/best_*.pkl
+reports/*
+!reports/model_results.json
+notebooks/catboost_info/
