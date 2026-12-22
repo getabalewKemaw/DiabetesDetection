@@ -1,0 +1,86 @@
+{
+  "regression": {
+    "best_model": "random_forest",
+    "models": {
+      "random_forest": {
+        "cv_rmse": 1.4806594307264185,
+        "test_rmse": 1.7651315985531137,
+        "best_params": {
+          "model__max_features": 1.0,
+          "model__n_estimators": 200
+        }
+      },
+      "gradient_boosting": {
+        "cv_rmse": 1.5185117260550922,
+        "test_rmse": 1.7512082507636535,
+        "best_params": {
+          "model__learning_rate": 0.05,
+          "model__n_estimators": 100
+        }
+      }
+    }
+  },
+  "classification": {
+    "best_model": "random_forest",
+    "target_definition": "glyhb > 7.0",
+    "selected_threshold": 0.35,
+    "models": {
+      "logistic_regression": {
+        "cv_f1": 0.7071387559808613,
+        "test_f1": 0.41379310344827586,
+        "test_recall": 0.5,
+        "test_roc_auc": 0.8585858585858586,
+        "best_params": {
+          "model__C": 1.0
+        }
+      },
+      "random_forest": {
+        "cv_f1": 0.7245016954150081,
+        "test_f1": 0.6153846153846154,
+        "test_recall": 0.6666666666666666,
+        "test_roc_auc": 0.9318181818181818,
+        "best_params": {
+          "model__max_features": "sqrt",
+          "model__n_estimators": 300
+        },
+        "selected_threshold": 0.35,
+        "threshold_f1_scores": {
+          "0.3": 0.7428571428571429,
+          "0.35": 0.7551020408163265,
+          "0.4": 0.7111111111111111,
+          "0.45": 0.6976744186046512,
+          "0.5": 0.6746987951807228,
+          "0.55": 0.6666666666666666,
+          "0.6": 0.5833333333333334,
+          "0.65": 0.46153846153846156,
+          "0.7": 0.39344262295081966
+        },
+        "selected_test_f1": 0.6923076923076923,
+        "test_brier_score": 0.07682993330051777
+      }
+    }
+  },
+  "metadata": {
+    "random_state": 42,
+    "test_size": 0.2,
+    "input_features": [
+      "chol",
+      "stab.glu",
+      "hdl",
+      "ratio",
+      "location",
+      "age",
+      "gender",
+      "height",
+      "weight",
+      "frame",
+      "bp.1s",
+      "bp.1d",
+      "waist",
+      "hip",
+      "time.ppn"
+    ],
+    "classification_target": "glyhb > 7.0",
+    "classification_threshold": 0.35
+  }
+}
