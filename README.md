@@ -63,8 +63,8 @@ For classification, **Random Forest achieved the highest F1-score** among the ev
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Leta-Kasahun/diabate-prediction.git
-cd diabate-prediction
+git clone https://github.com/getabalewKemaw/DiabetesDetection.git
+cd DiabetesDetection
 ```
 
 ### 2. Create a Virtual Environment
@@ -359,12 +359,12 @@ In particular:
 
 ## Author
 
-Leta Kasahun  
+[Getabalew Kemaw](https://github.com/getabalewKemaw)  
 Software Engineering Student
 
 ## Repository
 
-[GitHub – Diabetes Prediction System](https://github.com/Leta-Kasahun/diabate-prediction)
+[GitHub – Diabetes Prediction System](https://github.com/getabalewKemaw/DiabetesDetection)
 
 ## Note
 
