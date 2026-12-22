@@ -12,3 +12,4 @@ models/**/best_*.pkl
 reports/*
 !reports/model_results.json
 notebooks/catboost_info/
+.github/modernize/
